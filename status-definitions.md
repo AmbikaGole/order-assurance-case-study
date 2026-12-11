@@ -6,7 +6,7 @@ Every order is classified using **full timestamps** (date and time, not time of 
 
 - **Step 1:** the order is placed on the handheld device. This can happen at **any time on day D**, by **anyone working that day** (for example 07:00, 09:00 or 18:00).
 - **Step 2:** the order is submitted on the store computer. This must happen **at or before the cutoff: 05:00 on day D+1** for the delivery to arrive on the correct day.
-
+  
 ## Key times (assumptions, adjustable)
 
 | Term | Meaning | Example value |
